@@ -26,7 +26,7 @@ Herhangi bir kurulum gerekmez. Sadece tarayıcıda açın:
 index.html
 ```
 
-Ya da canlı siteye gidin → **[tanisan-seversin.vercel.app](https://tanisan-seversin.vercel.app)**
+Ya da canlı siteye gidin → **[tanisan-seversin.vercel.app](https://tanisanseversin.efeinan.dev)**
 
 ---
 
